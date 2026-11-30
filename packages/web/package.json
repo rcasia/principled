@@ -9,11 +9,11 @@
     ".": "./src/index.ts"
   },
   "dependencies": {
-    "@aws-sdk/client-ssm": "3.1141.0",
+    "@aws-sdk/client-ssm": "3.1178.0",
     "@principled/core": "*",
     "highlight.js": "11.12.0",
-    "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "scripts": {
     "typecheck": "tsc --build",
@@ -21,7 +21,7 @@
     "dev": "bun --hot src/bin.ts"
   },
   "devDependencies": {
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "happy-dom": "^20.14.5"
   }
